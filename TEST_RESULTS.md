@@ -1,0 +1,5 @@
+# Test results — falcon-bd (factory run #675, 2026-12-18)
+
+- Unit: `node tests/run-tests.js` → **51/51 passed** (6 bilingual sourced facts, stoop labelled “commonly cited”, 9 species / 4 resident / 5 migratory, size only for peregrine 36–58 cm, EN+BN+scientific search, status filter, 8-clue identify scoring incl. hover+brick-red → common kestrel top, speed conversions 389 km/h = 108.06 m/s / 241.71 mph / 100% of stoop, 0–500 validation, log validation incl. future and unreal dates, log totals, strict import schema incl. unknown-key and bad-entry rejection, 8-question bilingual quiz perfect/zero, Bengali digits).
+- Smoke: `node tests/smoke.mjs` (headless Chrome, raw CDP, file://) → **42/42 passed** at 1280px and 390px: title, 6 tabs, 6 fact cards, no horizontal overflow (also after বাংলা toggle), 9 species, BN search “শাহীন”=1, resident filter=4, favourite persisted, identify disclaimer + top match common kestrel, speed default 389 → 108.1 m/s / 100.0%, invalid speed rejected, empty log rejected, log add, typed-DELETE erase, 24 quiz radio options, quiz scored with explanation, বাংলা toggle persisted, 0 page errors, 0 network requests.
+- No repair cycles needed.
